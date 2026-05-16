@@ -1,0 +1,47 @@
+SAMPLE PREDICTIONS — Logistic Regression (TF-IDF)
+
+============================================================
+
+[1] ✓ True: neutral | Predicted: neutral
+     Message: I am checking if there is any scheduled maintenance today....
+
+[2] ✓ True: positive | Predicted: positive
+     Message: The app experience is smooth and reliable. I appreciate the quick response....
+
+[3] ✓ True: neutral | Predicted: neutral
+     Message: Can you confirm whether my ticket has been assigned?...
+
+[4] ✓ True: negative | Predicted: negative
+     Message: I have raised multiple tickets but nobody has fixed the problem. My ticket numbe...
+
+[5] ✓ True: negative | Predicted: negative
+     Message: Billing is incorrect and I was charged twice this month....
+
+[6] ✓ True: negative | Predicted: negative
+     Message: I want to cancel because the service quality is poor and unreliable....
+
+[7] ✓ True: negative | Predicted: negative
+     Message: The internet speed is slow and customer care is not helping....
+
+[8] ✓ True: neutral | Predicted: neutral
+     Message: Can you share the status of my router request?...
+
+[9] ✓ True: negative | Predicted: negative
+     Message: The product quality is bad and I regret purchasing it....
+
+[10] ✓ True: negative | Predicted: negative
+     Message: I have raised multiple tickets but nobody has fixed the problem. My ticket numbe...
+
+
+============================================================
+Classification Report:
+
+              precision    recall  f1-score   support
+
+    negative       1.00      1.00      1.00       109
+     neutral       1.00      1.00      1.00       104
+    positive       1.00      1.00      1.00        87
+
+    accuracy                           1.00       300
+   macro avg       1.00      1.00      1.00       300
+weighted avg       1.00      1.00      1.00       300
